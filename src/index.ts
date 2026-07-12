@@ -19,8 +19,8 @@ export function projectsModule(options: ProjectsModuleOptions = {}) {
       command: 'project',
       collection: 'projects',
       directory: 'src/content/projects',
-      defaultExtension: 'mdx',
-      template: 'project',
+      defaultExtension: 'mdx' as const,
+      template: 'project' as const,
     },
   };
 }

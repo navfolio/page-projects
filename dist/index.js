@@ -9,6 +9,7 @@ export function projectsModule(options = {}) {
             href: route,
         },
         collections: ['projects'],
+        i18n: projectsI18n,
         scaffold: {
             command: 'project',
             collection: 'projects',
@@ -18,3 +19,4 @@ export function projectsModule(options = {}) {
         },
     };
 }
+import { projectsI18n } from './i18n.js';

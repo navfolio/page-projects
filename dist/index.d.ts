@@ -11,6 +11,7 @@ export declare function projectsModule(options?: ProjectsModuleOptions): {
         href: string;
     };
     collections: string[];
+    i18n: import("@navfolio/core").NavfolioI18nContribution;
     scaffold: {
         command: string;
         collection: string;

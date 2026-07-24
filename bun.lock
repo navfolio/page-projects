@@ -4,16 +4,20 @@
   "workspaces": {
     "": {
       "name": "@navfolio/page-projects",
-      "dependencies": {
-        "@navfolio/core": "github:navfolio/core",
-      },
       "devDependencies": {
+        "@navfolio/core": "github:navfolio/core",
         "typescript": "^6.0.3",
       },
+      "peerDependencies": {
+        "@navfolio/core": ">=0.1.0",
+      },
+      "optionalPeers": [
+        "@navfolio/core",
+      ],
     },
   },
   "packages": {
-    "@navfolio/core": ["@navfolio/core@github:navfolio/core#cab4160", {}, "navfolio-core-cab4160", "sha512-SxIjZSqvjimn5jD2Ps0XBeDzmOuuvo/t83N4G1o9oYtmi8dhtfy8wVFdAcT/g+lUg8O89lt2uO6GIiIGJsfIpw=="],
+    "@navfolio/core": ["@navfolio/core@github:navfolio/core#1e7954f", {}, "navfolio-core-1e7954f", "sha512-QOYG+sFq379L9t9ND8ZU0di50akeTaEgA+o4pnjes5q7dL+Tmm0wogB38nEH2P4+jwh3Dzns+LgqPK+GCD+UYA=="],
 
     "typescript": ["typescript@6.0.3", "https://bnpm.byted.org/typescript/-/typescript-6.0.3.tgz", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw=="],
   }

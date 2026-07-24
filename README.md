@@ -17,3 +17,29 @@ export default defineNavfolioConfig({
   ],
 });
 ```
+
+## Content scaffold
+
+The module publishes an editable Markdown template at
+`templates/default.md`. After registering the module, expose the standard
+Navfolio script in the host:
+
+```json
+{
+  "scripts": {
+    "project:new": "bun scripts/new-content.ts project"
+  }
+}
+```
+
+Create a project with its default content directory, or choose another
+project-relative output directory:
+
+```bash
+bun run project:new my-project
+bun run project:new my-project src/content/drafts
+```
+
+The filename is also used as the initial `title`. The template supports
+`{{ title }}`, `{{ slug }}`, `{{ isoDate }}`, `{{ date }}`, and the
+`| yaml` filter for YAML-safe scalar values.

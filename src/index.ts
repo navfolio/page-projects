@@ -21,7 +21,7 @@ export function projectsModule(options: ProjectsModuleOptions = {}) {
       collection: 'projects',
       directory: 'src/content/projects',
       defaultExtension: 'mdx' as const,
-      template: 'project' as const,
+      template: new URL('../templates/default.md', import.meta.url),
     },
   };
 }

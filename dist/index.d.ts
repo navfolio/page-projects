@@ -17,7 +17,7 @@ export declare function projectsModule(options?: ProjectsModuleOptions): {
         collection: string;
         directory: string;
         defaultExtension: "mdx";
-        template: "project";
+        template: URL;
     };
 };
 //# sourceMappingURL=index.d.ts.map

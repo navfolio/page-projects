@@ -41,5 +41,5 @@ bun run project:new my-project src/content/drafts
 ```
 
 The filename is also used as the initial `title`. The template supports
-`{{ title }}`, `{{ slug }}`, `{{ isoDate }}`, `{{ date }}`, and the
+`<%= title %>`, `<%= slug %>`, `<%= isoDate %>`, `<%= date %>`, and the
 `| yaml` filter for YAML-safe scalar values.

@@ -1,7 +1,7 @@
 ---
-title: {{ title | yaml }}
+title: <%= title | yaml %>
 description: ""
-date: {{ isoDate | yaml }}
+date: <%= isoDate | yaml %>
 draft: true
 sticky: false
 heroImage: ""
@@ -20,6 +20,6 @@ sidebar:
   relatedPosts: false
 ---
 
-# {{ title }}
+# <%= title %>
 
 Describe the project, the decisions behind it, and useful links.
